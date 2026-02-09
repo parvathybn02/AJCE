@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinetic Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="loader">
+        <div class="counter">0%</div>
+    </div>
+    <div class="noise-overlay"></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header>
+        <nav>
+            <a href="#hero" class="logo">PORTFOLIO</a>
+            <div class="menu-toggle">MENU</div>
+        </nav>
+        <div class="nav-menu">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#work" class="nav-link">Work</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="kinetic-section">
+            <div class="hero-content">
+                <h1 class="kinetic-text" data-text="CREATIVE">CREATIVE</h1>
+                <h1 class="kinetic-text outline" data-text="DEVELOPER">DEVELOPER</h1>
+                <h1 class="kinetic-text" data-text="DESIGNER">DESIGNER</h1>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+            </div>
+        </section>
+
+        <section id="about" class="marquee-section">
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <span>INNOVATION • ARTISTRY • CODE • IDENTITY • </span>
+                    <span>INNOVATION • ARTISTRY • CODE • IDENTITY • </span>
+                </div>
+            </div>
+            <div class="about-text">
+                <p>I craft digital experiences that merge artistic vision with technical precision. Every pixel has a
+                    purpose.</p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2>TECHNICAL ARSENAL</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <span class="skill-icon">⚡</span>
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React / Vue</li>
+                        <li>Three.js / WebGL</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-icon">🛠️</span>
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Python</li>
+                        <li>SQL / NoSQL</li>
+                        <li>API Design</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-icon">🎨</span>
+                    <h3>Design</h3>
+                    <ul>
+                        <li>Figma / Adobe XD</li>
+                        <li>Motion Graphics</li>
+                        <li>3D Modeling</li>
+                        <li>Typography</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-icon">🚀</span>
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Git / GitHub</li>
+                        <li>Webpack / Vite</li>
+                        <li>Docker</li>
+                        <li>Agile Workflow</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="work-section">
+            <h2>SELECTED WORK</h2>
+            <div class="project-list">
+                <div class="project-item">
+                    <span class="project-number">01</span>
+                    <h3 class="project-title">NEON VERSE</h3>
+                    <span class="project-cat">Web Design</span>
+                    <div class="project-preview"
+                        style="background-image: url('https://picsum.photos/seed/neon/600/400');"></div>
+                </div>
+                <div class="project-item">
+                    <span class="project-number">02</span>
+                    <h3 class="project-title">ABSTRACT UI</h3>
+                    <span class="project-cat">Interface</span>
+                    <div class="project-preview"
+                        style="background-image: url('https://picsum.photos/seed/ui/600/400');"></div>
+                </div>
+                <div class="project-item">
+                    <span class="project-number">03</span>
+                    <h3 class="project-title">FLUID TYPE</h3>
+                    <span class="project-cat">Experiment</span>
+                    <div class="project-preview"
+                        style="background-image: url('https://picsum.photos/seed/fluid/600/400');"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="identity" class="identity-section">
+            <div class="identity-container">
+                <div class="identity-image">
+                    <img src="https://picsum.photos/seed/identity/800/1000" alt="Identity Abstract">
+                </div>
+                <div class="identity-content">
+                    <h2>THE<br>CREATOR</h2>
+                    <p>I am a digital artisan, weaving code and design into immersive narratives. My work is an
+                        exploration of the space between logic and emotion, structure and chaos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-section">
+            <h2>EXPERTISE</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-num">01</span>
+                    <h3>Creative<br>Dev</h3>
+                    <p>Building immersive web experiences using WebGL, Canvas, and modern tech stacks.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-num">02</span>
+                    <h3>UI/Visual<br>Design</h3>
+                    <p>Crafting pixel-perfect interfaces with a focus on typography and motion.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-num">03</span>
+                    <h3>Brand<br>Identity</h3>
+                    <p>Developing unique visual languages that resonate and stand out.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-num">04</span>
+                    <h3>Interaction<br>Design</h3>
+                    <p>Micro-interactions and animations that bring digital products to life.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-content">
+                <span class="subtitle">NEXT STEPS</span>
+                <h2>GOT A PROJECT?</h2>
+                <a href="mailto:hello@example.com" class="email-link">LET'S COLLABORATE</a>
+            </div>
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#" class="social-link">INSTAGRAM</a>
+                    <a href="#" class="social-link">TWITTER</a>
+                    <a href="#" class="social-link">LINKEDIN</a>
+                    <a href="#" class="social-link">GITHUB</a>
+                </div>
+                <div class="footer-meta">
+                    <span>© 2026 KINETIC PORTFOLIO</span>
+                    <span>BASED IN CYBERSPACE</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
